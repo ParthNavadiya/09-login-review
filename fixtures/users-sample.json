@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "email": "legacy.one@example.com",
+    "password_hash": "e15c74e76048f7d82c7a1adae1c2162c16688032ee383645f46b7badf8b71326",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "email": "Legacy.Two@Example.com",
+    "password_hash": "cd9488bcfbfa0e3a5f0858134eb91be3b0c1bb73a3e6afff079a61334053c3d6",
+    "created_at": "2024-01-02T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "email": "legacy.three@example.org",
+    "password_hash": "b7ce1deb1ec1a7b723d95378f18c5f039f9fea94127c4cb460d49bf181232af6",
+    "created_at": "2024-01-03T00:00:00Z"
+  },
+  {
+    "id": 4,
+    "email": "LEGACY.FOUR@EXAMPLE.COM",
+    "password_hash": "70e372b9eebfe53332fe4ea9fddb470a6df860058a5515536643b31d62a2ef3b",
+    "created_at": "2024-01-04T00:00:00Z"
+  },
+  {
+    "id": 5,
+    "email": "legacy.five@example.net",
+    "password_hash": "a83d85952e92dd29e53ec9b84574ff8d0d876206e7bc0cf0d811bf343180327e",
+    "created_at": "2024-01-05T00:00:00Z"
+  }
+]
